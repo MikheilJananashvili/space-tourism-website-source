@@ -1,0 +1,181 @@
+.destination {
+    background-image: url('../assets/destination/background-destination-desktop.jpg');
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.left {
+    color: white;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    font-family: 'Bellefair', serif;
+}
+
+.planet {
+    width: 445px;
+    height: 445px;
+    border-radius: 50%;
+}
+
+.right {
+    color: white;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 40px;
+    font-family: 'Bellefair', serif;
+}
+
+.nav-dest {
+    display: flex;
+    gap: 34px;
+    font-family: 'Barlow', sans-serif;
+}
+
+.dest-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    padding-bottom: 10px;
+}
+
+.dest-btn:hover {
+    border-bottom: 3px solid white;
+    padding-bottom: 7px;
+}
+
+.dest-btn.active {
+    border-bottom: 3px solid white;
+    padding-bottom: 7px;
+}
+
+.dest-info {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+    font-family: 'Barlow', sans-serif;
+}
+
+h2 {
+    font-size: 100px;
+    margin: 0;
+}
+
+.dest-text {
+    font-size: 18px;
+    line-height: 32px;
+    color: #D0D6F9;
+    max-width: 450px;
+}
+
+.spacer {
+    height: 1px;
+    width: 100%;
+    background-color: #383B4B;
+    margin: 40px 0;
+}
+
+.dest-stats {
+    display: flex;
+    gap: 80px;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.stat-title {
+    font-size: 14px;
+    color: #D0D6F9;
+    letter-spacing: 2.36px;
+}
+
+h3 {
+    font-size: 28px;
+    margin: 0;
+    font-family: 'Bellefair', serif;
+}
+
+strong {
+    font-weight: bold;
+    color: grey;
+}
+
+.box {
+    gap: 500px;
+}
+
+@media (max-width: 1400px) {
+    .destination {
+        background-image: url('../assets/destination/background-destination-tablet.jpg');
+        background-size: cover;
+        height: auto;
+    }
+
+    .box {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-top: 200px;
+        gap: 100px;
+    }
+
+    .left {
+        width: 100%;
+        align-items: center;
+    }
+
+    .right {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .dest-info {
+        align-items: center;
+    }
+}
+
+@media (max-width: 850px) {
+    .destination {
+        background-image: url('../assets/destination/background-destination-mobile.jpg');
+        background-size: cover;
+        height: auto;
+    }
+
+    .box {
+        margin-top: 100px;
+    }
+
+    .planet {
+        width: 170px;
+        height: 170px;
+    }
+
+    h2 {
+        font-size: 56px;
+    }
+
+    .dest-text {
+        max-width: none;
+    }
+
+    .dest-stats {
+        flex-direction: column;
+        gap: 30px;
+    }
+}

@@ -1,0 +1,133 @@
+.technology {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    padding: 4rem 6rem;
+    background-image: url('../assets/technology/background-technology-desktop.jpg');
+    background-size: cover;
+    color: #fff;
+    font-family: 'Arial', sans-serif;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5rem;
+    margin-top: 0;
+}
+
+
+.technology-content {
+    max-width: 520px;
+    display: flex;
+    gap: 65px;
+}
+
+.technology-subtitle {
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    color: #cfcfcf;
+    display: block;
+    margin-bottom: 3rem;
+}
+
+.technology-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.step {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    background: none;
+}
+
+.step.active {
+    background: #fff;
+    color: #000;
+}
+
+.technology-label {
+    font-size: 28px;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 12px;
+    font-weight: normal;
+}
+
+.technology-title {
+    font-size: 48px;
+    margin-bottom: 24px;
+    font-weight: normal;
+}
+
+.technology-text {
+    font-size: 20px;
+    line-height: 1.8;
+    color: white;
+    margin-bottom: 80px;
+    font-family: 'Barlow', sans-serif;
+}
+
+.technology-image img {
+    max-width: 420px;
+    height: auto;
+}
+
+
+.technology-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.title {
+    margin-top: 100px;
+    margin-bottom: 0;
+}
+
+@media (max-width:1400px) {
+
+    .technology {
+        align-items: center;
+        background-image: url('../assets/technology/background-technology-tablet.jpg');
+    }
+
+    .flex {
+        flex-direction: column;
+        gap: 3rem;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .technology-content {
+        max-width: 100%;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .technology-steps {
+        flex-direction: row;
+        justify-content: center;
+    }
+}
+
+@media (max-width:850px) {
+
+    .technology {
+        background-image: url('../assets/technology/background-technology-mobile.jpg');
+    }
+
+}
